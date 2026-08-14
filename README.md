@@ -1,3 +1,5 @@
+
+
 # E-sports platform
 PNU 2020 Applied Design and Lab. team 6 
 
@@ -5,7 +7,7 @@ PNU 2020 Applied Design and Lab. team 6
 * sign up with email and authentication email
 * make,find and join team
 * make,find and join competition
-* check competition scehdules and competition tables
+* check competition schedules and competition tables
 * make,find and join practice match
 * check my game play stats
 
